@@ -105,25 +105,9 @@ bmi_clusters <- bmi_clusters %>%
   left_join(bmi_annotated, by = "rsID") %>%
   mutate(SNP = paste(CHR_hg38, BP_hg38, sep = ":"))
 
-# # Remove the CHR and BP columns with build 37 from bmi_annotated
-# bmi_annotated <- subset(bmi_annotated, select = -c(CHR, BP))
-# colnames(bmi_annotated)
-
 # Add the CHR_hg38 and BP_hg38, as well as other columns needed for MR, from bmi_annotated to bmi_clusters
 sum(bmi_clusters$SNP %in% bmi_annotated$SNP)
 sum(is.na(bmi_clusters$SNP))
-
-#bmi_clusters <- bmi_clusters %>%
-#  left_join(bmi_annotated, by = "SNP")
-
-# # Make a new SNP column in bmi_clusters in the format chromosome:base_pair_location, and rename the current SNP column to rsID
-# head(bmi_clusters)
-# bmi_clusters$chr_pos <- paste(bmi_clusters$CHR_hg38, bmi_clusters$BP_hg38, sep = ":")
-# bmi_clusters <- bmi_clusters %>%
-#   rename(rsID = SNP,
-#          SNP = chr_pos)
-# head(bmi_clusters)
-
 
 # Make bmi_clusters a dataframe
 bmi_clusters <- as.data.frame(bmi_clusters)
@@ -151,7 +135,7 @@ sum(is.na(bmi_annotated$SNP))
 sum(is.na(bmi_clusters$SNP))
 sum(bmi_clusters$SNP %in% bmi_annotated$SNP)
 
-# # After bmi_annotated is built (fix #4 above), extract the key pairs once
+# After bmi_annotated is built, extract the key pairs once
 bmi_keys <- bmi_annotated %>%
   select(CHR_hg38, BP_hg38)   # two-column key, already integer
 
