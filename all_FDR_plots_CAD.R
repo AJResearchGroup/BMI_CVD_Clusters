@@ -169,7 +169,7 @@ plot_b <- ggplot(panel_b, aes(x = IVW_b_step2, y = trait)) +
 plot_b
 
 # Shared legend
-# Extract legend from plot_a (temporarily turn legend on)
+# Extract legend from plot_a 
 plot_a_with_legend <- plot_a +
   theme(
     legend.position  = "bottom",
@@ -375,7 +375,7 @@ plot_b
 
 
 # Shared legend
-# Extract legend from plot_a (temporarily turn legend on)
+# Extract legend from plot_a
 plot_a_with_legend <- plot_a +
   theme(
     legend.position  = "bottom",
@@ -685,7 +685,7 @@ plot_b
 
 
 # Shared legend
-# Extract legend from plot_a (temporarily turn legend on)
+# Extract legend from plot_a 
 plot_a_with_legend <- plot_a +
   theme(
     legend.position  = "bottom",
