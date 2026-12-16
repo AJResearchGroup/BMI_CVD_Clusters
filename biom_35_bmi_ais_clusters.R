@@ -34,7 +34,6 @@ ais_clusters <- lapply(ais_clusters, function(dt) {
   dt
 })
 
-# The following lines were commented out on May 4th
 # Load snps map data
 snp_map <- rio::import("/home/tijst09/BMI_CVD_project/Molecular_traits_BMI_GWAS_files/snp_map_1kg.txt") %>%
   unite("chrpos", Chr:Pos, sep = ":", remove = TRUE)
