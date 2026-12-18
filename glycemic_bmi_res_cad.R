@@ -196,7 +196,7 @@ glyc_res <- lapply(bmi_clusters, function(x){
       return(myres)
     } else {
       cat("Harmonised data has zero rows for cluster:", 
-          unique(x$exposure), "and trait:",            # x$exposure instead of mrclust accessor
+          unique(x$exposure), "and trait:",            
           unique(g$outcome), "\n")
       return(NULL)
     }
