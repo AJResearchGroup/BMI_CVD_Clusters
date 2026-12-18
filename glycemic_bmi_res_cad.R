@@ -186,7 +186,7 @@ glyc_res <- lapply(bmi_clusters, function(x){
                                                 "mr_egger_regression",
                                                 "mr_weighted_median",
                                                 "mr_simple_median")) %>% tibble()
-      # Run hetero
+      # Run hetero and pleio
       het = TwoSampleMR::mr_heterogeneity(hm_data) %>% tibble()
       pleio = TwoSampleMR::mr_pleiotropy_test(hm_data)
       # Collect results
