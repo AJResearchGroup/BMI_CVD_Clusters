@@ -258,7 +258,7 @@ glyc_to_stroke_res <- lapply(glyc_traits, function(g){
     return(NULL)
   }
   
-  
+  # Run pleio
   pleio = tryCatch({
     TwoSampleMR::mr_pleiotropy_test(hm_data)
   }, error = function(e) {
