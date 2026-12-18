@@ -10,9 +10,6 @@ library(openxlsx)
 library(tibble)
 
 
-# With the old genome build
-#mtb_cs = rio::import("/proj/sens2017538/nobackup/Tijana/Metabolomics_HC/meta_EUR_all_lead_variants.tsv")
-
 # With the new genome build - from 38 to 37 so that it matches with the stroke GWAS
 mtb_cs = read_excel("~/Documents/IGP research assistant position/New CVD project/BMI-CVD codes/mtb_cs_hg19_new_try_3.xlsx")
 Strok <- vroom::vroom("~/Documents/IGP research assistant position/New CVD project/Saving all files from Pelle July 3 2026/BMI_CVD_project/Stroke/Meta_IS_BothMandF_GIGA_EA_allfiles_metaAnalyseSEbased_wogc_2021June11_NeNs3rdDp1e6.gwascatalog.tsv_2")
