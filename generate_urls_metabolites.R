@@ -21,7 +21,7 @@ writeLines(urls, "url_list.txt")
 cat("Generated", length(urls), "URLs\n")
 
 
-# The in bash, go to the folder (BMI_CVD_project > BMI_to_molecular_traits) and run:
+# Then in bash, go to the folder (BMI_CVD_project > BMI_to_molecular_traits) and run:
 module load R
 R
 install.packages("tidyverse", repos = "https://cloud.r-project.org")
